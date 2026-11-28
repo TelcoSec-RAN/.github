@@ -1,12 +1,13 @@
 # TelcoSec RAN
 
-TelcoSec RAN is a focused research group working on telecom security, lab-based validation, and internal coordination for authorized projects.
+TelcoSec RAN is a research organization dedicated to **research and development of offensive capabilities for radio access networks**. Work is conducted in authorized, isolated lab environments.
 
 > All work in this organization is intended for **authorized research in isolated lab environments only**.
 
 ## What we do
 
-- Telecom security research and repeatable lab-based validation
+- Offensive R&D for radio access networks
+- Repeatable lab-based validation of research findings
 - Shared documentation and coordination across internal projects
 - Controlled, reviewable workflows for collaborative work
 
